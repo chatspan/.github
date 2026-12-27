@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: ChatSpan AI website and guides
+    url: https://www.chatspanai.com
+    about: Read the guides before opening an issue
