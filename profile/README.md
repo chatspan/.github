@@ -7,3 +7,6 @@ ChatSpan AI is a free beta desktop app for Windows and Linux. Keep one conversat
 Download: https://www.chatspanai.com
 
 Free for noncommercial use.
+
+
+GitHub: [chatspan/chatspan-ai](https://github.com/chatspan/chatspan-ai)
